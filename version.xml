@@ -15,4 +15,5 @@
     <type>plugins.importexport</type>
     <release>2.0.0.0</release>
     <date>2021-01-16</date>
+    <class>ArticleImporterPlugin</class>
 </version>
